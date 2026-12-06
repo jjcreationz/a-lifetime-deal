@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17101d">
+  <meta name="description" content="A song made from our story, our answered prayer, and the forever ahead of us.">
+  <title>A Lifetime Deal ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <nav class="topline" aria-label="Page">
+      <span class="tiny-heart">♡</span>
+      <span>JUST FOR YOU</span>
+      <span class="tiny-heart">♡</span>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow">A little piece of our story</p>
+      <h1>A Lifetime<br><em>Deal</em></h1>
+      <div class="ornament" aria-hidden="true"><span></span> ♡ <span></span></div>
+      <p class="intro">Somehow, one little hello became my favourite story.</p>
+    </section>
+
+    <section class="player-card" aria-label="Song player">
+      <div class="album-art" aria-hidden="true">
+        <div class="art-ring ring-one"></div>
+        <div class="art-ring ring-two"></div>
+        <div class="art-heart">♡</div>
+        <div class="art-caption">YOU &amp; ME<br><small>ONE FOREVER</small></div>
+      </div>
+
+      <div class="track-info">
+        <p class="track-label">OUR SONG</p>
+        <h2>A Lifetime Deal</h2>
+        <p class="track-subtitle">A song for my answered prayer</p>
+      </div>
+
+      <audio id="song" preload="metadata">
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+      </audio>
+
+      <div class="controls">
+        <button id="playButton" class="play-button" type="button" aria-label="Play song">
+          <span id="playIcon">▶</span>
+        </button>
+        <div class="timeline">
+          <div class="time-row">
+            <span id="currentTime">0:00</span>
+            <span id="duration">0:00</span>
+          </div>
+          <input id="seekBar" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek through song">
+        </div>
+      </div>
+      <p id="playerStatus" class="player-status" aria-live="polite">Press play, and let this one be ours.</p>
+    </section>
+
+    <section class="letter">
+      <p class="letter-kicker">A NOTE FROM ME TO YOU</p>
+      <p class="letter-main">
+        I may have missed a few exits along the way, but somehow I found my way to you.
+        What began with a silly little message became one of the greatest gifts in my life.
+      </p>
+      <p class="letter-signoff">Here's to every road, every laugh, every prayer, and every tomorrow — together.</p>
+      <div class="signature">With all my love <span>♡</span></div>
+    </section>
+
+    <footer>
+      <p>16 · 12 · 2026</p>
+      <span>THE BEGINNING OF OUR FOREVER</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
